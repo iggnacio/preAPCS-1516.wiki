@@ -1,6 +1,6 @@
 Welcome to the preAPCS-1516 wiki!
 
-What is Computer Science? Computer science the study of thinking computationally,and progrmaming on various different programs such as JAVA.
+What is Computer Science? Computer science the study of thinking computationally, the study of how the computer functions, and progrmaming on various different programs such as JAVA.
 
 What are the advantages of writting programs? We are coming to a new era in wich technology is becomeing frequently more accesible and complex, writing programs can place you ahead of the curve in the technological field of work.
 
